@@ -1,6 +1,6 @@
 Zap is a light weight serverless programming platform designed mainly for IoT applications.
 
-Zap functions are currently written in C++, but any other with C linkage can be made to work easily.
+Zap functions are currently written in C++, but any language can be used with proper C++ support code.
 
 A simple zap function:
 ```cpp
