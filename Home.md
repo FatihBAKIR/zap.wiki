@@ -3,7 +3,7 @@ Zap is a light weight serverless programming platform designed mainly for IoT ap
 Zap functions are currently written in C++, but any language can be used with proper C++ support code.
 
 A simple zap function:
-// demo.cpp
+```
 void log(std::string arg, zap::call_info& ci)
 {
     ci.log->info("log called with {}", arg);
